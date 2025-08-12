@@ -38,7 +38,7 @@ const db = mysql.createConnection({
 
 db.connect(err =>{
   if(err){
-    console.log('error',err);
+    console.error('error',err);
     return;
   }
   console.log('connected');
